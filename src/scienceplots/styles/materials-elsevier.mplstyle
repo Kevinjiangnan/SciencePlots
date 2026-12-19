@@ -1,0 +1,52 @@
+# Materials / chemical-engineering journal style (Elsevier single column)
+# Layer on top of SciencePlots: plt.style.use(['science', 'no-latex', 'materials-elsevier'])
+# Elsevier single-column width is 90 mm (3.54 in); double column 190 mm (7.48 in).
+# For double column, override figure.figsize to 7.48, 3.2 in your script.
+
+figure.figsize : 3.54, 2.65
+figure.dpi : 200
+savefig.dpi : 600
+savefig.bbox : tight
+savefig.pad_inches : 0.03
+pdf.fonttype : 42
+ps.fonttype : 42
+
+font.family : sans-serif
+font.sans-serif : Arial, Helvetica, DejaVu Sans, sans-serif
+font.size : 8
+axes.labelsize : 8.5
+axes.titlesize : 8.5
+xtick.labelsize : 8
+ytick.labelsize : 8
+legend.fontsize : 7.5
+mathtext.fontset : dejavusans
+axes.unicode_minus : False
+
+# Okabe-Ito colourblind-safe cycle
+axes.prop_cycle : cycler('color', ['0072B2', 'E69F00', '009E73', 'CC79A7', '56B4E9', 'D55E00', '000000'])
+
+axes.linewidth : 0.8
+axes.grid : False
+lines.linewidth : 1.4
+lines.markersize : 4
+lines.markeredgewidth : 0.8
+
+xtick.direction : in
+xtick.major.size : 3.5
+xtick.major.width : 0.8
+xtick.minor.size : 2
+xtick.minor.width : 0.6
+xtick.minor.visible : True
+xtick.top : True
+
+ytick.direction : in
+ytick.major.size : 3.5
+ytick.major.width : 0.8
+ytick.minor.size : 2
+ytick.minor.width : 0.6
+ytick.minor.visible : True
+ytick.right : True
+
+legend.frameon : False
+legend.handlelength : 1.6
+legend.borderaxespad : 0.2
